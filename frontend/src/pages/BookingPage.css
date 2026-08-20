@@ -1,0 +1,108 @@
+.booking-page-container {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  min-width: 320px;
+  max-width: 480px;
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-top: 6px;
+  font-size: 1rem;
+  color: #334155;
+  background-color: #fff;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.submit-btn {
+  padding: 12px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.preview-container {
+  flex: 1;
+  min-width: 320px;
+  max-width: 400px;
+}
+
+.message-box {
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.message-success {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.message-error {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.live-preview-box {
+  padding: 24px;
+  background-color: #f1f5f9;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.live-preview-box h3 {
+  margin-top: 0;
+  color: #334155;
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+
+.live-preview-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.live-preview-item {
+  margin: 0;
+  color: #475569;
+}
+
+.live-preview-value {
+  color: #0f172a;
+}
